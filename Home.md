@@ -1,4 +1,4 @@
-Welcome to the Land-Investment-Portal
+Welcome to the Land Investment Portal
 
 To access the system, [click here](http://139.84.229.39/)
 
